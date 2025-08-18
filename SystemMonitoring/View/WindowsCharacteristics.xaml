@@ -1,0 +1,65 @@
+﻿<UserControl x:Class="SystemMonitoring.View.WindowsCharacteristics"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:SystemMonitoring.View"
+             xmlns:vm ="clr-namespace:SystemMonitoring.ViewModel"
+         mc:Ignorable="d" 
+         d:DesignHeight="600"
+         d:DesignWidth="822"
+         Style= "{StaticResource Page_Style}">
+    <UserControl.DataContext>
+        <vm:WindowsCharacteristicsVM/>
+    </UserControl.DataContext>
+    <Grid>
+        <Border Style="{StaticResource BorderSide}">
+            <Border Style="{StaticResource BorderInSide}">
+                <Grid Margin="14">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="100"/>
+                        <RowDefinition Height="70"/>
+                        <RowDefinition Height="70"/>
+                        <RowDefinition Height="70"/>
+                        <RowDefinition Height="70"/>
+                        <RowDefinition Height="70"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+                    <TextBlock Text="Характеристики Windows"
+                        Style="{StaticResource TitleText}"
+                     Grid.Row="0"/>
+                    <StackPanel Grid.Row="1" Orientation="Horizontal" >
+                    <TextBlock Text="Выпуск:"
+                    Style="{StaticResource Text}"/>
+                    <TextBlock Text="{Binding Model}"
+                    Style="{StaticResource Text2}"/>
+                    </StackPanel>
+                    <StackPanel Grid.Row="2" Orientation="Horizontal" >
+                        <TextBlock Text="Версия:"
+                    Style="{StaticResource Text}"/>
+                        <TextBlock Text="{Binding Version}"
+                   Style="{StaticResource Text2}"/>
+                    </StackPanel>
+                    <StackPanel Grid.Row="3" Orientation="Horizontal" >
+                        <TextBlock Text="Дата установки:"
+                    Style="{StaticResource Text}"/>
+                        <TextBlock Text="{Binding DateOfDownload}"
+                    Style="{StaticResource Text2}"/>
+                    </StackPanel>
+                    <StackPanel Grid.Row="4" Orientation="Horizontal" >
+                        <TextBlock Text="Производитель:"
+                    Style="{StaticResource Text}"/>
+                        <TextBlock Text="{Binding Manufacturer}"
+                    Style="{StaticResource Text2}"/>
+                    </StackPanel>
+                    <StackPanel Grid.Row="5" Orientation="Horizontal" >
+                        <TextBlock Text="Архитектура OC:"
+                    Style="{StaticResource Text}"/>
+                        <TextBlock Text="{Binding Architecture}"
+                    Style="{StaticResource Text2}"/>
+                    </StackPanel>
+                </Grid>
+            </Border>
+        </Border>
+    </Grid>
+</UserControl>

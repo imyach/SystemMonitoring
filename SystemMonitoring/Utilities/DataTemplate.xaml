@@ -1,0 +1,38 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:vm="clr-namespace:SystemMonitoring.ViewModel"
+                    xmlns:sm="clr-namespace:SystemMonitoring"
+                    xmlns:view="clr-namespace:SystemMonitoring.View">
+
+    <DataTemplate DataType="{x:Type vm:DeviceCharacteristicsVM}">
+        <view:DeviceCharacteristics/>
+    </DataTemplate>
+
+    <DataTemplate DataType="{x:Type vm:CPU_PageVM}">
+        <view:CPU_Page />
+    </DataTemplate>
+
+    <DataTemplate DataType="{x:Type vm:WindowsCharacteristicsVM}">
+        <view:WindowsCharacteristics/>
+    </DataTemplate>
+
+    <DataTemplate DataType="{x:Type vm:AutoStartVM}">
+        <view:AutoStart/>
+    </DataTemplate>
+    
+    <DataTemplate DataType="{x:Type vm:TasksManagerVM}">
+        <view:TasksManager/>
+    </DataTemplate>
+
+    <DataTemplate DataType="{x:Type vm:MemoryPageVM}">
+        <view:MemoryPage />
+    </DataTemplate>
+
+    <DataTemplate DataType="{x:Type vm:DisksPageVM}">
+        <view:DisksPage />
+    </DataTemplate>
+
+    <DataTemplate DataType="{x:Type vm:MainWindowVM}">
+        <sm:MainWindow/>
+    </DataTemplate>
+</ResourceDictionary>

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34728.123
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SystemMonitoring", "SystemMonitoring\SystemMonitoring.csproj", "{C7989DB1-3129-4033-9F88-748B6F121591}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C7989DB1-3129-4033-9F88-748B6F121591}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C7989DB1-3129-4033-9F88-748B6F121591}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C7989DB1-3129-4033-9F88-748B6F121591}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C7989DB1-3129-4033-9F88-748B6F121591}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C48EA1A1-B5B4-4C3E-A21C-C8D6FEE8C384}
+	EndGlobalSection
+EndGlobal

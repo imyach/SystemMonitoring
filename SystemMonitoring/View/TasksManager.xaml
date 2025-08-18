@@ -1,0 +1,43 @@
+﻿<UserControl x:Class="SystemMonitoring.View.TasksManager"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:SystemMonitoring.View"
+                 xmlns:vm ="clr-namespace:SystemMonitoring.ViewModel"
+     mc:Ignorable="d" 
+     d:DesignHeight="600"
+     d:DesignWidth="822"
+     Style="{StaticResource Page_Style}" >
+    <UserControl.DataContext>
+        <vm:TasksManagerVM/>
+    </UserControl.DataContext>
+    <Grid>
+        <Border Style="{StaticResource BorderSide}">
+            <Border Style="{StaticResource BorderInSide}">
+                <Grid Margin="14">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="50"/>
+                        <RowDefinition Height="50"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+                    <TextBlock Text="Процессы" Style="{StaticResource TitleText}"/>
+                    <TextBlock Grid.Row="1" VerticalAlignment="Center" Text="{Binding QuanityProgramm}" HorizontalAlignment="Left" FontSize="13" Foreground="#FFBFBFBF"  />
+                    <Button Grid.Row="1"  Style="{StaticResource UpdateBtn}" Command="{Binding UpdateList}"  ></Button>
+                    <TextBox Grid.Row="1" Style="{StaticResource SearchTbx}" Text="{Binding SearchText, UpdateSourceTrigger=PropertyChanged}" ></TextBox>
+                    <TextBlock Grid.Row="1" Text ="Поиск:" Style="{StaticResource Text_Style}" HorizontalAlignment="Right" Margin="0 0 280 0"/>
+                    <DataGrid Style="{StaticResource DataGridStyle1}" Grid.Row="2" 
+                              ItemsSource="{Binding ActiveProcess}"
+                              RowStyle="{StaticResource DataGridRowStyle1}"
+                              ColumnHeaderStyle="{DynamicResource DataGridColumnHeaderStyle1}"
+                              CellStyle="{StaticResource DataGridCellStyle1}">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="Название процесса" Width="300" Binding="{Binding NameProgramm}" />
+                            <DataGridTextColumn Header="Используемая память" Width="*" Binding="{Binding MemoryUsed}" />
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </Grid>
+            </Border>
+        </Border>
+    </Grid>
+</UserControl>
